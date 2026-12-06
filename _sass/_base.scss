@@ -1,0 +1,676 @@
+/* ======= Base ======= */
+body {
+  font-family: "Roboto", sans-serif;
+  color: $text-color-secondary;
+  background: $smoky-white;
+  font-size: 14px;
+  padding: 30px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 700;
+}
+
+a {
+  color: darken($theme-color, 15%);
+  &:hover {
+    text-decoration: underline;
+    color: darken($theme-color, 30%);
+  }
+  &:focus {
+    text-decoration: none;
+  }
+}
+
+p {
+  line-height: 1.5;
+}
+
+.wrapper {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  background: $theme-color;
+  max-width: 1000px;
+  margin: 0 auto;
+  position: relative;
+  @include box-shadow(0px 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.sidebar-wrapper {
+  grid-column: span 3;
+  order: $sidebar-order;
+  background: $theme-color;
+  color: #fff;
+  a {
+    color: #fff;
+  }
+  .profile-container {
+    padding: 30px;
+    //background: darken($theme-color, 10%);
+    background: rgba(0, 0, 0, 0.2);
+    text-align: center;
+    color: #fff;
+  }
+  .name {
+    font-size: 32px;
+    font-weight: 900;
+    margin-top: 0;
+    margin-bottom: 10px;
+  }
+  .tagline {
+    color: rgba(256, 256, 256, 0.6);
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+  .profile {
+    margin-bottom: 15px;
+  }
+
+  .avatar {
+    //used for profile image
+    max-width: 100px;
+    margin-bottom: 15px;
+    border: 0px solid #fff;
+    border-radius: 100%;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.1);
+  }
+  .contact-list {
+    .fas,
+    .fab,
+    .far {
+      margin-right: 5px;
+      font-size: 18px;
+      vertical-align: middle;
+    }
+    li {
+      margin-bottom: 15px;
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+  }
+  .container-block {
+    padding: 30px;
+  }
+  .container-block-title {
+    text-transform: uppercase;
+    font-size: 16px;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 15px;
+  }
+  .degree {
+    font-size: 14px;
+    margin-top: 0;
+    margin-bottom: 5px;
+  }
+  .education-container {
+    .item {
+      margin-bottom: 15px;
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+    .meta {
+      color: rgba(256, 256, 256, 0.6);
+      font-weight: 500;
+      margin-bottom: 0px;
+      margin-top: 0;
+    }
+    .time {
+      color: rgba(256, 256, 256, 0.6);
+      font-weight: 500;
+      margin-bottom: 0px;
+    }
+  }
+  .languages-container {
+   .lang-desc {
+     color: rgba(255, 255, 255, 0.6);
+
+     a {
+       color: inherit;
+       text-decoration: none;
+       border-bottom: 1px dotted currentColor;
+
+       &:hover {
+         color: #fff;
+         text-decoration: none;
+         border-bottom-style: solid;
+        }
+      }
+    }
+  }
+
+  .languages-list {
+    margin-bottom: 0;
+    li {
+      margin-bottom: 10px;
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+  }
+
+  .interests-list {
+    margin-bottom: 0;
+    li {
+      margin-bottom: 10px;
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+  }
+}
+
+.main-wrapper {
+  grid-column: span 7;
+  order: $resume-order;
+  background: #fff;
+  padding: 60px;
+  .section-title {
+    text-transform: uppercase;
+    font-size: 20px;
+    font-weight: 500;
+    color: darken($theme-color, 15%);
+    position: relative;
+    margin-top: 0;
+    margin-bottom: 20px;
+  }
+  .section {
+    margin-bottom: 30px;
+  }
+
+  .experiences-section,
+  .recommendations-section,
+  .educations-section {
+    .item {
+      margin-bottom: 30px;
+    }
+  }
+  .upper-row,
+  .second-upper-row {
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 2px;
+    display: flex;
+  }
+  .job-title,
+  .degree,
+  .cert-title,
+  .recommendation-person {
+    color: $text-color;
+    font-size: 16px;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-weight: 500;
+    flex: 75%;
+  }
+
+  .time,
+  .cert-url {
+    position: absolute;
+    right: 0;
+    top: 0;
+    color: $text-grey;
+    flex: 25%;
+  }
+  .company,
+  .recommendation-role,
+  .university,
+  .cert-org {
+    margin-bottom: 10px;
+    color: $text-grey;
+  }
+
+  .project-title {
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 0;
+    margin-bottom: 5px;
+    color: darken($theme-color, 15%);
+  }
+  .projects-section {
+    .intro {
+      margin-bottom: 30px;
+    }
+    .item {
+      margin-bottom: 15px;
+    }
+  }
+  .oss-section {
+    .intro {
+      margin-bottom: 30px;
+    }
+    .item {
+      margin-bottom: 15px;
+    }
+  }
+
+  .publication-title {
+    font-size: 16px;
+    font-weight: 400;
+    color: $text-color;
+    margin-bottom: 1px;
+  }
+  .publication-authors {
+    font-style: italic;
+    color: $text-grey;
+    margin-bottom: 1px;
+  }
+  .publications-section {
+    .intro {
+      margin-bottom: 30px;
+    }
+    .item {
+      margin-bottom: 15px;
+    }
+  }
+}
+
+.skillset {
+  .item {
+    margin-bottom: 15px;
+    overflow: hidden;
+  }
+  .level-title {
+    font-size: 14px;
+    margin-top: 0;
+    margin-bottom: 12px;
+  }
+  .level-bar {
+    height: 12px;
+    background: $smoky-white;
+  }
+  .level-bar-inner {
+    height: 12px;
+    background: lighten($theme-color, 15%);
+  }
+}
+
+.footer {
+  padding-top: 30px;
+  .copyright {
+    line-height: 1.6;
+    color: $text-color-secondary;
+    font-size: 13px;
+  }
+
+  .fa-heart {
+    color: $heart;
+  }
+}
+
+/* ======= CV Download Button ======= */
+.cv-download-button {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 14px;
+  border-radius: 4px;
+  background: $theme-color;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  text-decoration: none;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+
+  &:hover,
+  &:focus {
+    background: darken($theme-color, 10%);
+    color: #fff;
+    text-decoration: none;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+
+  &:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+}
+
+@media (max-width: 767px) {
+  .cv-download-button {
+    top: 12px;
+    right: 12px;
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+}
+
+/* ======= Unified Sidebar Lists ======= */
+.sidebar-wrapper {
+  .languages-list,
+  .interests-list,
+  .sidebar-skillset {
+    margin: 0;
+  }
+
+  .languages-list li,
+  .interests-list li,
+  .sidebar-skill-item {
+    position: relative;
+    padding-left: 11px;
+    margin-bottom: 9px;
+    color: #fff;
+    font-size: 13px;
+    line-height: 1.35;
+
+    &::before {
+      content: "•";
+      position: absolute;
+      top: 0;
+      left: 0;
+      color: rgba(255, 255, 255, 0.65);
+    }
+  }
+
+  .languages-list li:last-child,
+  .interests-list li:last-child,
+  .sidebar-skill-item:last-child {
+    margin-bottom: 0;
+  }
+}
+
+/* ======= Certifications ======= */
+.certifications-section {
+  .cert-title {
+    padding-right: 155px;
+  }
+
+  .certification-meta {
+    max-width: 145px;
+    text-align: right;
+    white-space: nowrap;
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      border-bottom: 1px dotted currentColor;
+
+      &:hover {
+        color: darken($theme-color, 10%);
+        border-bottom-style: solid;
+      }
+    }
+  }
+}
+
+@media (max-width: 767px) {
+  .certifications-section {
+    .upper-row {
+      display: block;
+      overflow: visible;
+      margin-bottom: 3px;
+    }
+
+    .cert-title {
+      padding-right: 0;
+    }
+
+    .certification-meta {
+      position: static;
+      display: block;
+      max-width: none;
+      margin-top: 3px;
+      text-align: left;
+      white-space: normal;
+    }
+  }
+}
+
+/* ======= Education Layout ======= */
+.educations-section {
+  .education-meta-row {
+    position: relative;
+    padding-right: 90px;
+    margin-bottom: 10px;
+
+    .university {
+      margin-bottom: 0;
+    }
+
+    .time {
+      position: absolute;
+      top: 0;
+      right: 0;
+      white-space: nowrap;
+    }
+  }
+
+  .item {
+    margin-bottom: 24px;
+  }
+}
+
+@media (max-width: 767px) {
+  .educations-section {
+    .education-meta-row {
+      padding-right: 0;
+
+      .time {
+        position: static;
+        margin-top: 2px;
+      }
+    }
+  }
+}
+
+/* ======= Project Links ======= */
+.projects-section {
+  .project-title {
+    margin-bottom: 2px;
+    color: $text-color;
+    font-weight: 500;
+  }
+
+  .project-links {
+    margin-bottom: 7px;
+    font-size: 13px;
+
+    a {
+      color: $theme-color;
+      text-decoration: none;
+      border-bottom: 1px dotted currentColor;
+
+      &:hover,
+      &:focus {
+        color: darken($theme-color, 10%);
+        text-decoration: none;
+        border-bottom-style: solid;
+      }
+
+      i {
+        margin-right: 3px;
+      }
+    }
+  }
+
+  .project-link-separator {
+    margin: 0 7px;
+    color: $text-grey;
+  }
+
+  .project-tagline {
+    line-height: 1.5;
+  }
+}
+
+/* ======= Experience Layout ======= */
+.experiences-section {
+  .experience-meta-row {
+    position: relative;
+    padding-right: 90px;
+    margin-bottom: 10px;
+
+    .company {
+      margin-bottom: 0;
+    }
+
+    .time {
+      position: absolute;
+      top: 0;
+      right: 0;
+      white-space: nowrap;
+    }
+  }
+}
+
+@media (max-width: 767px) {
+  .experiences-section {
+    .experience-meta-row {
+      padding-right: 0;
+
+      .time {
+        position: static;
+        margin-top: 2px;
+      }
+    }
+  }
+}
+
+/* ======= Theme Toggle ======= */
+.theme-toggle {
+  position: fixed;
+  top: 60px;
+  right: 20px;
+  z-index: 1000;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 14px;
+  border: 0;
+  border-radius: 4px;
+  background: $theme-color;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+
+  &:hover,
+  &:focus {
+    background: darken($theme-color, 10%);
+    outline: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .theme-toggle {
+    top: 50px;
+    right: 12px;
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+}
+
+/* ======= Dark Mode ======= */
+html.dark-mode {
+  body {
+    background: #181a1a;
+    color: #c8c8c4;
+  }
+
+  .wrapper {
+    background: #111313;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+  }
+
+  .main-wrapper {
+    background: #111313;
+    color: #c8c8c4;
+  }
+
+  .section-title {
+    color: #deddd7;
+  }
+
+  .section-title .fa-stack-2x {
+    color: #536f79;
+  }
+
+  .section-title .fa-inverse {
+    color: #f1f1ed;
+  }
+
+  .job-title,
+  .degree,
+  .project-title,
+  .cert-title {
+    color: #deddd7;
+  }
+
+  .career-profile,
+  .project-tagline,
+  .company,
+  .university,
+  .cert-org,
+  .publication-authors,
+  .publication-conference,
+  .item,
+  p,
+  li {
+    color: #c8c8c4;
+  }
+
+  .company,
+  .university,
+  .time,
+  .certification-meta,
+  .project-links,
+  .lang-desc {
+    color: #9ea9ad;
+  }
+
+  .main-wrapper a {
+    color: #9ebdca;
+
+    &:hover,
+    &:focus {
+      color: #c2dce6;
+    }
+  }
+
+  .project-links a,
+  .certification-meta a {
+    color: #9ebdca;
+
+    &:hover,
+    &:focus {
+      color: #c2dce6;
+    }
+  }
+
+  footer {
+    background: #181a1a;
+    color: #9a9d9d;
+    border-top-color: #292c2c;
+  }
+
+  .cv-download-button,
+  .theme-toggle {
+    background: #536f79;
+
+    &:hover,
+    &:focus {
+      background: darken(#536f79, 8%);
+    }
+  }
+}

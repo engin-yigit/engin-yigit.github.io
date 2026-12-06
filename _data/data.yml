@@ -1,0 +1,180 @@
+#
+# Be aware that even a small syntax error here can lead to failures in output.
+#
+
+sidebar:
+  position: right
+  about: False
+  education: False
+
+  # Profile information
+  name: Engin Yiğit
+  tagline: Elektrotechnik | Energiesysteme, Modellierung & Simulation
+  avatar: profile.png?v=20261007 #profil fotoğrafı sürüm parametresi tarayıcı önbelleğini yeniler
+
+  # Sidebar links
+  email: enginyigit.de@gmail.com
+  location: Bad Säckingen, Deutschland
+  work_authorization: "Arbeitserlaubnis: vorhanden"
+  website:
+  linkedin: engin-yigit
+  xing:
+  github: engin-yigit
+  telegram:
+  gitlab:
+  bitbucket:
+  bluesky:
+  twitter:
+  stack-overflow:
+  codewars:
+  goodreads:
+  mastodon:
+  hackerrank:
+  leetcode:
+  pdf:
+
+  languages:
+    title: Sprachen
+    info:
+    - idiom: Deutsch
+      level: B2 – Deutsch-Test für den Beruf (telc), Zertifikat vorhanden
+
+    - idiom: Englisch
+      level: Sehr gute Kenntnisse (Dissertation und Publikationen auf Englisch)
+
+    - idiom: Türkisch
+      level: Muttersprache
+
+  interests:
+    title: Fachliche Interessen
+    info:
+    - item: Energiewende und neue Technologien
+    - item: Datenanalyse und Programmierung
+    - item: Sprachenlernen
+
+career-profile:
+  title: Kurzprofil
+  summary: |
+    Promotion in Elektrotechnik sowie langjährige Erfahrung in Hochschullehre,
+    Forschung und akademischer Koordination in der Elektro- und Energietechnik.
+    Fachliche Schwerpunkte sind mathematische Modellierung, numerische Analyse und
+    Simulation technischer Systeme mit besonderem Bezug zu Transformatoren und
+    elektrischen Energiesystemen. Dokumentierte Portfolio-Projekte mit Python und
+    pandapower umfassen Lastflussanalysen in Nieder- und Mittelspannungsnetzen.
+    Ziel ist der Einstieg in eine technisch-analytische Position in der deutschen
+    Energie- und Elektroindustrie, insbesondere in den Bereichen Netzplanung,
+    Netzberechnung, Simulation und Bewertung elektrischer Systeme.
+
+education:
+  title: Ausbildung
+  info:
+  - degree: PhD in Elektrotechnik und Elektronik
+    university: Yeditepe University, Istanbul (Türkei)
+    time: 2018–2025
+    details: |
+      Dissertation: [Emergency loading of power transformers](https://tezara.org/theses/938055#abstract_translated_section)
+        - CLPU-Analyse zur thermischen Belastung von Verteiltransformatoren sowie Entwicklung einer Smart-Grid-basierten VSAC-Laststeuerung zur Begrenzung der Hot-Spot-Temperatur
+
+  - degree: Masterabschluss in Elektronik
+    university: Sakarya University, Sakarya (Türkei)
+    time: 2006–2009
+    details: |
+      Masterarbeit: [Chaotic analysis of ferroresonance events in power transformers](https://tezara.org/theses/245180#abstract_translated_section)
+        - Analyse von Ferroresonanz-Ereignissen in Leistungstransformatoren mit Methoden der nichtlinearen Dynamik
+
+  - degree: Bachelor in Elektrotechnik und Elektronik
+    university: Sakarya University, Sakarya (Türkei)
+    time: 2001–2006
+
+experiences:
+  title: Beruflicher Werdegang
+  info:
+  - role: Berufliche Neuorientierung und Weiterbildung
+    time: 04.2024–heute
+    company: Bad Säckingen, Deutschland
+    details: |
+        - Umzug nach Deutschland; Integrations- und Berufssprachkurse bis zum Niveau B2 abgeschlossen
+        - Promotion 2025 abgeschlossen; zwei dokumentierte technische Portfolio-Projekte erstellt
+
+  - role: Dozent für Elektrotechnik und Energietechnik
+    time: 09.2009–03.2024
+    company: Istanbul Arel University, Türkei
+    details: |
+        - Eigenständige Lehre in Schaltungstheorie, elektrischen Maschinen, Leistungselektronik und Regelungstechnik sowie Betreuung studentischer Projekte und Laborarbeiten
+        - Leitung des Fachbereichs Elektrizität und Energie (2009–2020) mit Verantwortung für Lehrplanung und Koordination von Lehrenden, Prüfungen, Laboren und Praktika
+
+  - role: Wissenschaftlicher Mitarbeiter im Bereich Elektrotechnik
+    time: 09.2006–08.2009
+    company: Haliç University, Türkei
+    details: |
+        - Mitwirkung im Lehr- und Laborbetrieb sowie organisatorische Unterstützung des Fachbereichs
+
+certifications:
+  title: Weiterbildung & Zertifikate
+  list:
+  - name: Akbank Machine Learning Bootcamp
+    organization: Global AI Hub / Akbank
+    year: 11/2023
+    organization_url: "https://www.globalaihub.com/"
+    description: Mit 10million.AI; Python for Machine Learning und Abschlussprojekt zum Melbourne Housing Market.
+
+  - name: Aygaz Deep Learning Bootcamp
+    organization: Global AI Hub / Aygaz
+    year: 12/2023
+    organization_url: "https://www.globalaihub.com/"
+    description: Mit 10million.AI; Deep-Learning-Kurse und Abschlussprojekt zur Hunderassenerkennung.
+
+projects:
+  title: Projekte (Portfolio)
+  intro: >
+    Dokumentierte technische Portfolio-Projekte mit Python und pandapower zur
+    modellgestützten Analyse elektrischer Netze.
+
+  assignments:
+  - title: "EV-Integration im Niederspannungsnetz"
+    link: "https://github.com/engin-yigit/P1_EV_Impact_Analysis"
+    report_link: "https://github.com/engin-yigit/P1_EV_Impact_Analysis/blob/main/results/reports/P1_EV_Kurzbericht.pdf"
+    tagline: "Szenariobasierte Lastflussanalyse eines repräsentativen Niederspannungsnetzes bei variabler EV-Penetration und Gleichzeitigkeit. Im Modell war der Transformator der maßgebende Engpass; die Begrenzung der Ladeleistung von 11 auf 7 kW verschob die erste kritische EV-Penetration von ca. 12 % auf ca. 18 %."
+
+  - title: "PV-Hosting-Capacity im Mittelspannungsnetz"
+    link: "https://github.com/engin-yigit/P2_PV_Hosting_Capacity"
+    report_link: "https://github.com/engin-yigit/P2_PV_Hosting_Capacity/blob/main/results/reports/P2_PV_Kurzbericht.pdf"
+    tagline: "Hosting-Capacity-Analyse eines repräsentativen Mittelspannungsnetzes bei steigender dezentraler PV-Einspeisung. Im Modell wurde die erste technische Grenze bei ca. 10,3 MW durch die Leitungsauslastung bestimmt; eine Wirkleistungsbegrenzung erhöhte die Brutto-Aufnahmegrenze auf ca. 14,7 MW, während die effektive Einspeiseleistung nahezu unverändert blieb."
+
+publications:
+  title: Publikationen
+  intro:
+  papers:
+  - title: Investigation of IEC thermal models of power transformers - IEEE Xplore, 2017
+    link: "https://ieeexplore.ieee.org/abstract/document/8266388"
+
+  - title: Investigation of oil and winding temperature models of power transformers - IEEE Xplore, 2016
+    link: "https://ieeexplore.ieee.org/abstract/document/7851954"
+
+skills:
+  title: Kernkompetenzen
+
+  toolset:
+  - name: Mathematische Modellierung & Simulation technischer Systeme
+
+  - name: Numerische Analyse, Plausibilitätsprüfung & Ergebnisinterpretation
+
+  - name: Thermische Transformatorenanalyse & Cold Load Pickup (CLPU)
+
+  - name: Elektrische Energiesysteme, Schaltungstheorie & Lastflussrechnung
+
+  - name: Python / pandas / NumPy / Matplotlib / pandapower
+
+  - name: MATLAB / Simulink / Wolfram Mathematica
+
+  - name: LaTeX / Overleaf / Git (Grundlagen) / Linux / MS Office
+
+  - name: Technische Dokumentation, Ergebnisdarstellung, Planung & Koordination
+
+
+footer: >
+  Erstellt von Engin Yiğit · Stand: 10/2026 ·
+  Basierend auf dem
+  <a href="https://themes.3rdwavemedia.com/bootstrap-templates/resume/orbit-free-resume-cv-bootstrap-theme-for-developers/"
+     target="_blank"
+     rel="noopener noreferrer">Orbit-Design von Xiaoying Riley</a>
