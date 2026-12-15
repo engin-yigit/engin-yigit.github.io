@@ -40,7 +40,7 @@ sidebar:
       level: B2 – Deutsch-Test für den Beruf (telc), Zertifikat vorhanden
 
     - idiom: Englisch
-      level: Sehr gute Kenntnisse (Dissertation und Publikationen auf Englisch)
+      level: Gute Kenntnisse (Dissertation und Publikationen auf Englisch)
 
     - idiom: Türkisch
       level: Muttersprache
@@ -60,10 +60,10 @@ career-profile:
     Fachliche Schwerpunkte sind mathematische Modellierung, numerische Analyse und
     Simulation technischer Systeme mit besonderem Bezug zu Transformatoren und
     elektrischen Energiesystemen. Dokumentierte Portfolio-Projekte mit Python und
-    pandapower umfassen Lastflussanalysen in Nieder- und Mittelspannungsnetzen.
-    Ziel ist der Einstieg in eine technisch-analytische Position in der deutschen
-    Energie- und Elektroindustrie, insbesondere in den Bereichen Netzplanung,
-    Netzberechnung, Simulation und Bewertung elektrischer Systeme.
+    pandapower umfassen Lastfluss- und Kurzschlussanalysen in Nieder- und
+    Mittelspannungsnetzen. Ziel ist der Einstieg in eine technisch-analytische
+    Position in der deutschen Energie- und Elektroindustrie, insbesondere in
+    Netzplanung, Netzberechnung, Simulation und Bewertung elektrischer Systeme.
 
 education:
   title: Ausbildung
@@ -73,14 +73,15 @@ education:
     time: 2018–2025
     details: |
       Dissertation: [Emergency loading of power transformers](https://tezara.org/theses/938055#abstract_translated_section)
-        - CLPU-Analyse zur thermischen Belastung von Verteiltransformatoren sowie Entwicklung einer Smart-Grid-basierten VSAC-Laststeuerung zur Begrenzung der Hot-Spot-Temperatur
+        - Berechnung der Erwärmung von Verteiltransformatoren nach längeren Stromausfällen (Cold Load Pickup) mit thermischem IEEE-Modell und Monte-Carlo-Simulation
+        - Entwicklung einer Smart-Grid-basierten Steuerung drehzahlgeregelter Klimageräte zur Begrenzung der Hot-Spot-Temperatur
 
-  - degree: Masterabschluss in Elektronik
+  - degree: Master in Elektrotechnik und Elektronik
     university: Sakarya University, Sakarya (Türkei)
     time: 2006–2009
     details: |
       Masterarbeit: [Chaotic analysis of ferroresonance events in power transformers](https://tezara.org/theses/245180#abstract_translated_section)
-        - Analyse von Ferroresonanz-Ereignissen in Leistungstransformatoren mit Methoden der nichtlinearen Dynamik
+        - Analyse der Ferroresonanz in Transformatoren mit Methoden der nichtlinearen Dynamik
 
   - degree: Bachelor in Elektrotechnik und Elektronik
     university: Sakarya University, Sakarya (Türkei)
@@ -93,8 +94,8 @@ experiences:
     time: 04.2024–heute
     company: Bad Säckingen, Deutschland
     details: |
-        - Umzug nach Deutschland; Integrations- und Berufssprachkurse bis zum Niveau B2 abgeschlossen
-        - Promotion 2025 abgeschlossen; zwei dokumentierte technische Portfolio-Projekte erstellt
+        - Promotion 2025 abgeschlossen; Portfolio-Projekte zur Netzberechnung mit Python erstellt
+        - Umzug nach Deutschland; Integrations- und Berufssprachkurse bis Niveau B2 abgeschlossen
 
   - role: Dozent für Elektrotechnik und Energietechnik
     time: 09.2009–03.2024
@@ -131,49 +132,56 @@ projects:
     modellgestützten Analyse elektrischer Netze.
 
   assignments:
+  - title: "Kurzschluss und Schutzselektivität im 20-kV-Netz mit PV-Park"
+    link: "https://github.com/engin-yigit/kurzschluss-und-schutzselektivitaet"
+    report_link: "https://github.com/engin-yigit/kurzschluss-und-schutzselektivitaet/blob/main/results/reports/Kurzschluss_und_Schutzselektivitaet_Kurzfassung_DE.pdf"
+    tagline: "Berechnung der Kurzschlussströme mit pandapower (Verfahren nach IEC 60909) und Prüfung der Schutzstaffelung bei 0 bis 7,5 MVA PV-Leistung. Mit 5 MVA PV-Leistung bleibt der Schutz selektiv; bei anhaltend hoher Rückspeisung kann der Reserveschutz ohne Fehler auslösen."
+
+  - title: "Ladesteuerung oder Trafotausch: 86 Ladepunkte im Niederspannungsnetz"
+    link: "https://github.com/engin-yigit/netzplanung-elektromobilitaet"
+    report_link: "https://github.com/engin-yigit/netzplanung-elektromobilitaet/blob/main/results/reports/Netzplanung_Elektromobilitaet_Kurzfassung_DE.pdf"
+    tagline: "Vergleich einer statischen Abschätzung mit Lastfluss-Zeitreihen im Viertelstundentakt. Die statische Abschätzung überschätzt die Trafoauslastung (122 % statt 81 %); im Stresstest mit 2,5-facher Basislast sind Ladesteuerung oder ein 400-kVA-Trafo nötig."
+
+  - title: "Netzanschluss eines 2,5-MW-Industriebetriebs im 22-kV-Netz"
+    link: "https://github.com/engin-yigit/netzanschluss-grossverbraucher"
+    report_link: "https://github.com/engin-yigit/netzanschluss-grossverbraucher/blob/main/results/reports/Netzanschluss_Grossverbraucher_Kurzfassung_DE.pdf"
+    tagline: "Stündliche Lastflüsse über ein Jahr (8.760 h) für Normalbetrieb und Ersatzversorgung im CINELDI-Referenznetz; Vergleich von Bezugsbegrenzung und Netzverstärkung. Ohne Ausbau sind in beiden Schaltzuständen nur rund 0,9 MW möglich; für 2,5 MW sind rund 1 km Parallelleitungen und gut 8 MVA Einspeiseleistung nötig."
+
   - title: "EV-Integration im Niederspannungsnetz"
-    link: "https://github.com/engin-yigit/P1_EV_Impact_Analysis"
-    report_link: "https://github.com/engin-yigit/P1_EV_Impact_Analysis/blob/main/results/reports/P1_EV_Kurzbericht.pdf"
+    link: "https://github.com/engin-yigit/ev-ladelast-niederspannungsnetz"
+    report_link: "https://github.com/engin-yigit/ev-ladelast-niederspannungsnetz/blob/main/results/reports/P1_EV_Kurzbericht.pdf"
     tagline: "Szenariobasierte Lastflussanalyse eines repräsentativen Niederspannungsnetzes bei variabler EV-Penetration und Gleichzeitigkeit. Im Modell war der Transformator der maßgebende Engpass; die Begrenzung der Ladeleistung von 11 auf 7 kW verschob die erste kritische EV-Penetration von ca. 12 % auf ca. 18 %."
 
   - title: "PV-Hosting-Capacity im Mittelspannungsnetz"
-    link: "https://github.com/engin-yigit/P2_PV_Hosting_Capacity"
-    report_link: "https://github.com/engin-yigit/P2_PV_Hosting_Capacity/blob/main/results/reports/P2_PV_Kurzbericht.pdf"
+    link: "https://github.com/engin-yigit/pv-aufnahmefaehigkeit-mittelspannungsnetz"
+    report_link: "https://github.com/engin-yigit/pv-aufnahmefaehigkeit-mittelspannungsnetz/blob/main/results/reports/P2_PV_Kurzbericht.pdf"
     tagline: "Hosting-Capacity-Analyse eines repräsentativen Mittelspannungsnetzes bei steigender dezentraler PV-Einspeisung. Im Modell wurde die erste technische Grenze bei ca. 10,3 MW durch die Leitungsauslastung bestimmt; eine Wirkleistungsbegrenzung erhöhte die Brutto-Aufnahmegrenze auf ca. 14,7 MW, während die effektive Einspeiseleistung nahezu unverändert blieb."
 
 publications:
   title: Publikationen
   intro:
   papers:
-  - title: Investigation of IEC thermal models of power transformers - IEEE Xplore, 2017
+  - title: Investigation of IEC thermal models of power transformers<br>E. Yiğit, C. Uçak – Konferenzbeitrag, ELECO 2017 (IEEE Xplore)
     link: "https://ieeexplore.ieee.org/abstract/document/8266388"
 
-  - title: Investigation of oil and winding temperature models of power transformers - IEEE Xplore, 2016
+  - title: Investigation of oil and winding temperature models of power transformers<br>E. Yiğit, C. Uçak – Konferenzbeitrag, ELECO 2016 (IEEE Xplore)
     link: "https://ieeexplore.ieee.org/abstract/document/7851954"
 
 skills:
   title: Kernkompetenzen
 
   toolset:
-  - name: Mathematische Modellierung & Simulation technischer Systeme
+  - name: "Modellierung: Mathematische Modellierung, Simulation, numerische Analyse und Plausibilitätsprüfung"
 
-  - name: Numerische Analyse, Plausibilitätsprüfung & Ergebnisinterpretation
+  - name: "Energietechnik: Thermische Analyse des Belastungsverhaltens von Transformatoren bei Cold Load Pickup (CLPU); elektrische Energiesysteme, Schaltungstheorie und Lastflussrechnung"
 
-  - name: Thermische Transformatorenanalyse & Cold Load Pickup (CLPU)
+  - name: "Programmierung: Python (pandas, NumPy, Matplotlib, pandapower), MATLAB/Simulink"
 
-  - name: Elektrische Energiesysteme, Schaltungstheorie & Lastflussrechnung
-
-  - name: Python / pandas / NumPy / Matplotlib / pandapower
-
-  - name: MATLAB / Simulink / Wolfram Mathematica
-
-  - name: LaTeX / Overleaf / Git (Grundlagen) / Linux / MS Office
-
-  - name: Technische Dokumentation, Ergebnisdarstellung, Planung & Koordination
+  - name: "Software: Wolfram Mathematica, LaTeX/Overleaf, Git, Linux, MS Office"
 
 
 footer: >
-  Erstellt von Engin Yiğit · Stand: 10/2026 ·
+  Erstellt von Engin Yiğit · Stand: 12/2026 ·
   Basierend auf dem
   <a href="https://themes.3rdwavemedia.com/bootstrap-templates/resume/orbit-free-resume-cv-bootstrap-theme-for-developers/"
      target="_blank"

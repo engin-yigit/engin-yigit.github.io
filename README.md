@@ -14,6 +14,36 @@ It is intended as a supplementary online profile alongside my formal PDF r√©sum√
 
 ## Portfolio Projects
 
+### Short Circuit and Protection Selectivity
+
+Short-circuit and protection-grading study of a 20 kV network with a PV park using Python and pandapower.
+
+- Short-circuit currents following the IEC 60909 method
+- Protection grading for 0 to 7.5 MVA of PV power
+- Effect of sustained reverse power flow on backup protection
+
+[GitHub Repository](https://github.com/engin-yigit/kurzschluss-und-schutzselektivitaet)
+
+### Charging Control or Transformer Replacement
+
+Low-voltage network study with 86 charging points using Python and pandapower.
+
+- Static estimate compared with 15-minute load-flow time series
+- Stress test with 2.5 times the base load
+- Charging control and a 400 kVA transformer as options
+
+[GitHub Repository](https://github.com/engin-yigit/netzplanung-elektromobilitaet)
+
+### Grid Connection of a 2.5 MW Industrial Site
+
+Connection study in the 22 kV CINELDI reference network using Python and pandapower.
+
+- Hourly load flows over one year (8,760 h)
+- Normal operation and backup supply
+- Import limitation compared with grid reinforcement
+
+[GitHub Repository](https://github.com/engin-yigit/netzanschluss-grossverbraucher)
+
 ### EV Impact Analysis
 
 Scenario-based load-flow analysis of a low-voltage distribution network using Python and pandapower.
@@ -23,7 +53,7 @@ Scenario-based load-flow analysis of a low-voltage distribution network using Py
 - EV penetration scenarios
 - Simplified mitigation analysis
 
-[GitHub Repository](https://github.com/engin-yigit/P1_EV_Impact_Analysis)
+[GitHub Repository](https://github.com/engin-yigit/ev-ladelast-niederspannungsnetz)
 
 ### PV Hosting Capacity
 
@@ -34,7 +64,7 @@ Scenario-based hosting-capacity analysis of a medium-voltage distribution networ
 - PV hosting-capacity sweep
 - Simplified active-power mitigation
 
-[GitHub Repository](https://github.com/engin-yigit/P2_PV_Hosting_Capacity)
+[GitHub Repository](https://github.com/engin-yigit/pv-aufnahmefaehigkeit-mittelspannungsnetz)
 
 ## Main Features
 
