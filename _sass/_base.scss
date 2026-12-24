@@ -347,6 +347,7 @@ p {
 
 @media (max-width: 767px) {
   .cv-download-button {
+    position: absolute;
     top: 12px;
     right: 12px;
     padding: 8px 10px;
@@ -574,10 +575,82 @@ p {
 
 @media (max-width: 767px) {
   .theme-toggle {
+    position: absolute;
     top: 50px;
     right: 12px;
     padding: 8px 10px;
     font-size: 12px;
+  }
+}
+
+/* Tablets and narrow windows: both buttons in a row above the page */
+@media screen and (min-width: 768px) and (max-width: 1365px) {
+  body {
+    padding-top: 64px;
+  }
+
+  .cv-download-button,
+  .theme-toggle {
+    position: absolute;
+    top: 16px;
+    right: unquote("max(30px, calc(50% - 500px))");
+  }
+
+  .theme-toggle {
+    margin-right: 180px;
+  }
+}
+
+/* ======= Back to Top ======= */
+.back-to-top {
+  display: none;
+}
+
+@media screen and (max-width: 1365px) {
+  .back-to-top {
+    position: fixed;
+    right: 6px;
+    bottom: 16px;
+    z-index: 1000;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: $theme-color;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease, visibility 0.2s ease;
+
+    &.is-visible {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    &:hover,
+    &:focus {
+      background: darken($theme-color, 10%);
+    }
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .back-to-top {
+    right: 4px;
+    width: 36px;
+    height: 36px;
+    font-size: 14px;
+  }
+
+  .footer {
+    padding-bottom: 60px;
   }
 }
 
@@ -665,7 +738,8 @@ html.dark-mode {
   }
 
   .cv-download-button,
-  .theme-toggle {
+  .theme-toggle,
+  .back-to-top {
     background: #536f79;
 
     &:hover,
