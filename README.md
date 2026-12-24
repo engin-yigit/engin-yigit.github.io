@@ -14,6 +14,26 @@ It is intended as a supplementary online profile alongside my formal PDF r√©sum√
 
 ## Portfolio Projects
 
+### Grid Connection of a PV and Battery Storage Park
+
+Connection study in a rural 20 kV SimBench network using Python and pandapower.
+
+- Two connection points: a nearby feeder and the substation busbar
+- Annual load flows in 15-minute steps with an export limit
+- Curtailment and net energy with and without battery storage
+
+[GitHub Repository](https://github.com/engin-yigit/netzanschluss-pv-batteriespeicher)
+
+### Power Distribution of an Industrial Plant
+
+Preliminary design of a 20/0.4 kV supply using Python and pandapower.
+
+- One 1,600 kVA transformer compared with two 800 kVA transformers
+- Supply after a transformer failure with load shedding
+- Cable sizing, short-circuit currents following the IEC 60909 method and protection grading
+
+[GitHub Repository](https://github.com/engin-yigit/energieverteilung-industriebetrieb)
+
 ### Short Circuit and Protection Selectivity
 
 Short-circuit and protection-grading study of a 20 kV network with a PV park using Python and pandapower.
@@ -43,28 +63,6 @@ Connection study in the 22 kV CINELDI reference network using Python and pandapo
 - Import limitation compared with grid reinforcement
 
 [GitHub Repository](https://github.com/engin-yigit/netzanschluss-grossverbraucher)
-
-### EV Impact Analysis
-
-Scenario-based load-flow analysis of a low-voltage distribution network using Python and pandapower.
-
-- Transformer and line loading analysis
-- Voltage profile evaluation
-- EV penetration scenarios
-- Simplified mitigation analysis
-
-[GitHub Repository](https://github.com/engin-yigit/ev-ladelast-niederspannungsnetz)
-
-### PV Hosting Capacity
-
-Scenario-based hosting-capacity analysis of a medium-voltage distribution network using Python and pandapower.
-
-- Voltage-rise assessment
-- Transformer and line loading analysis
-- PV hosting-capacity sweep
-- Simplified active-power mitigation
-
-[GitHub Repository](https://github.com/engin-yigit/pv-aufnahmefaehigkeit-mittelspannungsnetz)
 
 ## Main Features
 

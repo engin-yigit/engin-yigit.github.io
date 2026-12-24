@@ -132,6 +132,16 @@ projects:
     modellgestützten Analyse elektrischer Netze.
 
   assignments:
+  - title: "Netzanschluss eines PV-Batteriespeicherparks im 20-kV-Netz"
+    link: "https://github.com/engin-yigit/netzanschluss-pv-batteriespeicher"
+    report_link: "https://github.com/engin-yigit/netzanschluss-pv-batteriespeicher/blob/main/results/reports/Netzanschluss_PV_Batteriespeicher_Kurzfassung_DE.pdf"
+    tagline: "Vergleich von zwei Anschlusspunkten im SimBench-Netz mit Lastflüssen im Viertelstundentakt über ein Jahr. Am nahen Abzweig sind wegen der Spannungsänderung 7,4 statt der beantragten 14,2 MW möglich; mit einem 2-Stunden-Speicher liegt die jährliche Nettoeinspeisung dort nur 0,2 % unter der am Umspannwerk."
+
+  - title: "Energieverteilung eines Industriebetriebs: ein oder zwei Transformatoren"
+    link: "https://github.com/engin-yigit/energieverteilung-industriebetrieb"
+    report_link: "https://github.com/engin-yigit/energieverteilung-industriebetrieb/blob/main/results/reports/Energieverteilung_Kurzfassung_DE.pdf"
+    tagline: "Technische Vorplanung der 20/0,4-kV-Versorgung mit Leistungsbilanz, Kabelbemessung, Kurzschlussrechnung (Verfahren nach IEC 60909) und Schutzstaffelung. Fällt einer von zwei 800-kVA-Transformatoren aus, versorgt der andere nach dem Lastabwurf noch 67 % der Spitzenlast; mit nur einem 1.600-kVA-Transformator stünde der Betrieb still."
+
   - title: "Kurzschluss und Schutzselektivität im 20-kV-Netz mit PV-Park"
     link: "https://github.com/engin-yigit/kurzschluss-und-schutzselektivitaet"
     report_link: "https://github.com/engin-yigit/kurzschluss-und-schutzselektivitaet/blob/main/results/reports/Kurzschluss_und_Schutzselektivitaet_Kurzfassung_DE.pdf"
@@ -146,16 +156,6 @@ projects:
     link: "https://github.com/engin-yigit/netzanschluss-grossverbraucher"
     report_link: "https://github.com/engin-yigit/netzanschluss-grossverbraucher/blob/main/results/reports/Netzanschluss_Grossverbraucher_Kurzfassung_DE.pdf"
     tagline: "Stündliche Lastflüsse über ein Jahr (8.760 h) für Normalbetrieb und Ersatzversorgung im CINELDI-Referenznetz; Vergleich von Bezugsbegrenzung und Netzverstärkung. Ohne Ausbau sind in beiden Schaltzuständen nur rund 0,9 MW möglich; für 2,5 MW sind rund 1 km Parallelleitungen und gut 8 MVA Einspeiseleistung nötig."
-
-  - title: "EV-Integration im Niederspannungsnetz"
-    link: "https://github.com/engin-yigit/ev-ladelast-niederspannungsnetz"
-    report_link: "https://github.com/engin-yigit/ev-ladelast-niederspannungsnetz/blob/main/results/reports/P1_EV_Kurzbericht.pdf"
-    tagline: "Szenariobasierte Lastflussanalyse eines repräsentativen Niederspannungsnetzes bei variabler EV-Penetration und Gleichzeitigkeit. Im Modell war der Transformator der maßgebende Engpass; die Begrenzung der Ladeleistung von 11 auf 7 kW verschob die erste kritische EV-Penetration von ca. 12 % auf ca. 18 %."
-
-  - title: "PV-Hosting-Capacity im Mittelspannungsnetz"
-    link: "https://github.com/engin-yigit/pv-aufnahmefaehigkeit-mittelspannungsnetz"
-    report_link: "https://github.com/engin-yigit/pv-aufnahmefaehigkeit-mittelspannungsnetz/blob/main/results/reports/P2_PV_Kurzbericht.pdf"
-    tagline: "Hosting-Capacity-Analyse eines repräsentativen Mittelspannungsnetzes bei steigender dezentraler PV-Einspeisung. Im Modell wurde die erste technische Grenze bei ca. 10,3 MW durch die Leitungsauslastung bestimmt; eine Wirkleistungsbegrenzung erhöhte die Brutto-Aufnahmegrenze auf ca. 14,7 MW, während die effektive Einspeiseleistung nahezu unverändert blieb."
 
 publications:
   title: Publikationen
