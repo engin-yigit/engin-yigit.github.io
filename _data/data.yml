@@ -126,7 +126,7 @@ certifications:
     description: Mit 10million.AI; Deep-Learning-Kurse und Abschlussprojekt zur Hunderassenerkennung.
 
 projects:
-  title: Projekte (Portfolio)
+  title: Projekte
   intro: >
     Dokumentierte technische Portfolio-Projekte mit Python und pandapower zur
     modellgestützten Analyse elektrischer Netze.
@@ -135,27 +135,27 @@ projects:
   - title: "Netzanschluss eines PV-Batteriespeicherparks im 20-kV-Netz"
     link: "https://github.com/engin-yigit/netzanschluss-pv-batteriespeicher"
     report_link: "https://github.com/engin-yigit/netzanschluss-pv-batteriespeicher/blob/main/results/reports/Netzanschluss_PV_Batteriespeicher_Kurzfassung_DE.pdf"
-    tagline: "Vergleich von zwei Anschlusspunkten im SimBench-Netz mit Lastflüssen im Viertelstundentakt über ein Jahr. Am nahen Abzweig sind wegen der Spannungsänderung 7,4 statt der beantragten 14,2 MW möglich; mit einem 2-Stunden-Speicher liegt die jährliche Nettoeinspeisung dort nur 0,2 % unter der am Umspannwerk."
+    tagline: "Am nahen Abzweig im SimBench-Netz sind nur 7,4 statt 14,2 MW möglich. Mit 2-Stunden-Speicher speist der Park dort im Jahr aber fast so viel Energie ein wie am Umspannwerk."
 
   - title: "Energieverteilung eines Industriebetriebs: ein oder zwei Transformatoren"
     link: "https://github.com/engin-yigit/energieverteilung-industriebetrieb"
     report_link: "https://github.com/engin-yigit/energieverteilung-industriebetrieb/blob/main/results/reports/Energieverteilung_Kurzfassung_DE.pdf"
-    tagline: "Technische Vorplanung der 20/0,4-kV-Versorgung mit Leistungsbilanz, Kabelbemessung, Kurzschlussrechnung (Verfahren nach IEC 60909) und Schutzstaffelung. Fällt einer von zwei 800-kVA-Transformatoren aus, versorgt der andere nach dem Lastabwurf noch 67 % der Spitzenlast; mit nur einem 1.600-kVA-Transformator stünde der Betrieb still."
+    tagline: "Vorplanung mit Kabelbemessung und Kurzschlussrechnung: Bei zwei Transformatoren bleiben nach einem Ausfall 67 % der Spitzenlast versorgt, bei nur einem steht der Betrieb still."
 
   - title: "Kurzschluss und Schutzselektivität im 20-kV-Netz mit PV-Park"
     link: "https://github.com/engin-yigit/kurzschluss-und-schutzselektivitaet"
     report_link: "https://github.com/engin-yigit/kurzschluss-und-schutzselektivitaet/blob/main/results/reports/Kurzschluss_und_Schutzselektivitaet_Kurzfassung_DE.pdf"
-    tagline: "Berechnung der Kurzschlussströme mit pandapower (Verfahren nach IEC 60909) und Prüfung der Schutzstaffelung bei 0 bis 7,5 MVA PV-Leistung. Mit 5 MVA PV-Leistung bleibt der Schutz selektiv; bei anhaltend hoher Rückspeisung kann der Reserveschutz ohne Fehler auslösen."
+    tagline: "Kurzschlussrechnung (Verfahren nach IEC 60909): Mit 5 MVA PV-Leistung bleibt der Schutz selektiv. Bei anhaltend hoher Rückspeisung kann der Reserveschutz ohne Fehler auslösen."
 
   - title: "Ladesteuerung oder Trafotausch: 86 Ladepunkte im Niederspannungsnetz"
     link: "https://github.com/engin-yigit/netzplanung-elektromobilitaet"
     report_link: "https://github.com/engin-yigit/netzplanung-elektromobilitaet/blob/main/results/reports/Netzplanung_Elektromobilitaet_Kurzfassung_DE.pdf"
-    tagline: "Vergleich einer statischen Abschätzung mit Lastfluss-Zeitreihen im Viertelstundentakt. Die statische Abschätzung überschätzt die Trafoauslastung (122 % statt 81 %); im Stresstest mit 2,5-facher Basislast sind Ladesteuerung oder ein 400-kVA-Trafo nötig."
+    tagline: "Lastflüsse im Viertelstundentakt: Der 250-kVA-Trafo reicht mit 81 % Auslastung aus. Im Stresstest mit 2,5-facher Basislast ist eine Ladesteuerung oder ein 400-kVA-Trafo nötig."
 
   - title: "Netzanschluss eines 2,5-MW-Industriebetriebs im 22-kV-Netz"
     link: "https://github.com/engin-yigit/netzanschluss-grossverbraucher"
     report_link: "https://github.com/engin-yigit/netzanschluss-grossverbraucher/blob/main/results/reports/Netzanschluss_Grossverbraucher_Kurzfassung_DE.pdf"
-    tagline: "Stündliche Lastflüsse über ein Jahr (8.760 h) für Normalbetrieb und Ersatzversorgung im CINELDI-Referenznetz; Vergleich von Bezugsbegrenzung und Netzverstärkung. Ohne Ausbau sind in beiden Schaltzuständen nur rund 0,9 MW möglich; für 2,5 MW sind rund 1 km Parallelleitungen und gut 8 MVA Einspeiseleistung nötig."
+    tagline: "Im CINELDI-Referenznetz sind bei Ersatzversorgung ohne Ausbau nur rund 0,9 MW möglich. Für 2,5 MW braucht es rund 1 km Parallelleitungen und gut 8 MVA Einspeiseleistung."
 
 publications:
   title: Publikationen
